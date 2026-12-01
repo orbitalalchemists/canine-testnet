@@ -5,11 +5,20 @@ A cooperative testnet (`jackal-testnet-1`) run by the Orbital Alchemists
 validator. Testnet validators are set up **before launch**: this repo holds
 the join script now, and the testnet genesis plus your node pack later.
 
-## Step 1 — get the canined binary
+## Step 1 — build the canined binary
 
-Install the official Jackal `v5.1.2` release, or build it from source
-([release link — add before flip]). Note what you actually ran — the
-version and its sha256.
+The official `v5.1.2` release carries source only (no prebuilt binaries),
+so build it — you need [Go](https://go.dev) installed first:
+
+    git clone https://github.com/JackalLabs/canine-chain.git
+    cd canine-chain
+    git checkout v5.1.2
+    make install
+
+That puts `canined` in your Go bin (`~/go/bin/canined` by default). Run
+`canined version` — it should print `5.1.2`. If your shell can't find the
+command, that's fine: the script in Step 2 will ask you for the path.
+
 
 ## Step 2 — run join-testnet.sh
 
