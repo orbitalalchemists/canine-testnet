@@ -142,6 +142,41 @@
           },
           "name": "fee_collector",
           "permissions": []
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "jkl1dz29y6lvhqdtt0cv7rl0km06nndnsm6se6kpj6",
+          "pub_key": null,
+          "account_number": "256416",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "jkl1gvuhs0zp05x8dnjpufhqhv6yptpqytukllj684",
+          "pub_key": null,
+          "account_number": "256417",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "jkl1rzeksv7wvrh7fgdtu0yy38ff4wx4jzw02tycpq",
+          "pub_key": null,
+          "account_number": "256418",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "jkl1xhuhlhyvqmarw77k40wjqfs2msd0jvezt2dkmk",
+          "pub_key": null,
+          "account_number": "256419",
+          "sequence": "0"
+        },
+        {
+          "@type": "/cosmos.auth.v1beta1.BaseAccount",
+          "address": "jkl1y3d3u0kfrvazun7c4fxlvaku4jscqekslygk96",
+          "pub_key": null,
+          "account_number": "256420",
+          "sequence": "0"
         }
       ],
       "params": {
@@ -176,7 +211,7 @@
           ]
         },
         {
-          "address": "jkl1zs8p4l62z684lewe0ztlzje00qzyr426fum26l",
+          "address": "jkl1y3d3u0kfrvazun7c4fxlvaku4jscqekslygk96",
           "coins": [
             {
               "amount": "10000000000000",
@@ -508,7 +543,7 @@
               "max_rate": "0.200000000000000000",
               "max_change_rate": "0.010000000000000000"
             },
-            "update_time": "2026-12-07T14:00:00Z"
+            "update_time": "2026-12-10T14:00:00Z"
           },
           "min_self_delegation": "1"
         },
@@ -537,7 +572,7 @@
               "max_rate": "0.200000000000000000",
               "max_change_rate": "0.010000000000000000"
             },
-            "update_time": "2026-12-07T14:00:00Z"
+            "update_time": "2026-12-10T14:00:00Z"
           },
           "min_self_delegation": "1"
         },
@@ -566,7 +601,7 @@
               "max_rate": "0.200000000000000000",
               "max_change_rate": "0.010000000000000000"
             },
-            "update_time": "2026-12-07T14:00:00Z"
+            "update_time": "2026-12-10T14:00:00Z"
           },
           "min_self_delegation": "1"
         },
@@ -595,7 +630,7 @@
               "max_rate": "0.200000000000000000",
               "max_change_rate": "0.010000000000000000"
             },
-            "update_time": "2026-12-07T14:00:00Z"
+            "update_time": "2026-12-10T14:00:00Z"
           },
           "min_self_delegation": "1"
         }
@@ -670,7 +705,7 @@
     },
     "version": {}
   },
-  "genesis_time": "2026-12-07T14:00:00Z",
+  "genesis_time": "2026-12-10T14:00:00Z",
   "initial_height": "1",
   "validators": []
 }
